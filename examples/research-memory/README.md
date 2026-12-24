@@ -40,4 +40,4 @@ node tools/ui.mjs atlas --dir examples/research-memory
 
 `--check` validates map/data consistency before writing and refuses missing/stale map rows without replacing existing HTML; it does not verify truth. `--no-open` suppresses the browser. Rendering reads selected local data and generates static HTML; it does no network access, research, source discovery, agents, directory scans, watching, or automatic refresh. Rerun after authorized edits. The custom `report` command still reads native `evaluation-roundN.json` reports.
 
-Original repository screenshots document the historical GitHub two-gate base, **not this updated local custom-rubric UI**. Rendering this fictional atlas is not evidence of real research or a live-model review.
+The map, scores and loop pictures in the repository README show this example. Rendering this fictional atlas is not evidence of real research or a live-model review.
